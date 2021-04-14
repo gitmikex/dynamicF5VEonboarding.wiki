@@ -1,6 +1,6 @@
 The following diagram illustrates a sample lab architecture required for the solution.
 
-![](https://github.com/LeonardosGitHub/dynamicF5VEonboarding/blob/master/images/architechture/lab_diagram.png)
+![](https://github.com/gitmikex/dynamicF5VEonboarding/blob/master/images/architechture/lab_diagram.png)
 
 
 ## Prerequisites for this solution
