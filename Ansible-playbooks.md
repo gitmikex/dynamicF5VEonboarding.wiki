@@ -14,13 +14,13 @@ To decrypt
 
 `ansible-vault decrypt roles/manage-secret/secrets.yaml`
 
-![](https://github.com/LeonardosGitHub/dynamicF5VEonboarding/blob/master/images/ansible/common/manage-secret.png)
+![](https://github.com/gitmikex/dynamicF5VEonboarding/blob/main/images/ansible/common/manage-secret.png)
 
 ### build_provider (BIG-IP) [task] 
 
 Commonly used throughout to build the provider variable from secrets. This fact "{{provider}}" is used to authenticate to the BIGIP across several tasks.
 
-![](https://github.com/LeonardosGitHub/dynamicF5VEonboarding/blob/master/images/ansible/common/bigip-provider.png)
+![](https://github.com/gitmikex/dynamicF5VEonboarding/blob/main/images/ansible/common/bigip-provider.png)
 
 **Variables used in the manage-secret role**
 
@@ -61,7 +61,7 @@ These can be found in main.yaml of the role manage-secret. The sensitive items w
 Commonly used throughout to build the provider variable from secrets. This fact "{{nios_provider}}" is used to authenticate to the IPAM across several tasks.
 
 
-![](https://github.com/LeonardosGitHub/dynamicF5VEonboarding/blob/master/images/ansible/common/nios-provider.png)
+![](https://github.com/gitmikex/dynamicF5VEonboarding/blob/main/images/ansible/common/nios-provider.png)
 
 
 ### Detailed explanation of playbooks/roles for each workflows
