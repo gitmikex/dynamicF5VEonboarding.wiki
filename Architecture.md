@@ -24,7 +24,7 @@ These are the two types of files under each datacenter
 
 ### Structure of the [app repository](https://github.com/gitmikex/app-repo)
 
-App repository consists of yaml files for each application. Inside, it contains app related truths like app_name, IPs, template to use for that app etc. [Here](https://githu.com/gitmikex/app-repo/master/app1.yaml) is a sample app.
+App repository consists of yaml files for each application. Inside, it contains app related truths like app_name, IPs, template to use for that app etc. [Here](https://github.com/gitmikex/app-repo/master/app1.yaml) is a sample app.
 
 ### BIG-IQ
 
