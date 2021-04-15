@@ -17,14 +17,14 @@ The following diagram illustrates a sample lab architecture required for the sol
 
 These are the two types of files under each datacenter
 
-*  [big-ip-hostname](https://github.com/gitmikex/infra-repo/master/virtualDataCenter/bigip-example.json) - Contains the IP information like management IPs and Self IPs.
+*  [big-ip-hostname](https://github.com/gitmikex/infra-repo/blob/master/virtualDataCenter/bigip-example.json) - Contains the IP information like management IPs and Self IPs.
 
 
-*  [envDefaultBuildvalues](https://www.github.com/gitmikex/infra-repo/master/virtualDataCenter/envDefaultBuildvalues.json) - Contains the default information for that particular datacenter, e.g. DNS,NTP, AS3 and DO RPM values, SNMP etc.
+*  [envDefaultBuildvalues](https://www.github.com/gitmikex/infra-repo/blob/master/virtualDataCenter/envDefaultBuildvalues.json) - Contains the default information for that particular datacenter, e.g. DNS,NTP, AS3 and DO RPM values, SNMP etc.
 
 ### Structure of the [app repository](https://github.com/gitmikex/app-repo)
 
-App repository consists of yaml files for each application. Inside, it contains app related truths like app_name, IPs, template to use for that app etc. [Here](https://github.com/gitmikex/app-repo/master/app1.yaml) is a sample app.
+App repository consists of yaml files for each application. Inside, it contains app related truths like app_name, IPs, template to use for that app etc. [Here](https://github.com/gitmikex/app-repo/blob/main/app1.yaml) is a sample app.
 
 ### BIG-IQ
 
