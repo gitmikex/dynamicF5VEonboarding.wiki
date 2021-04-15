@@ -1,3 +1,3 @@
 The following diagram explains the workflows
 
-[Workflows](https://lucid.app/lucidchart/f6719c08-4378-4d2b-900b-62997609d3ce/view?page=0_0#)
+[Workflows](https://lucid.app/lucidchart/68519f4f-f675-4520-be13-e806083713b2/edit?page=ulS7peZua9np9#)
