@@ -20,7 +20,7 @@ These are the two types of files under each datacenter
 *  [big-ip-hostname](https://raw.githubusercontent.com/gitmikex/infra-repo/master/virtualDataCenter/bigip-example.json) - Contains the IP information like management IPs and Self IPs.
 
 
-*  [envDefaultBuildvalues](https://raw.githubusercontent.com/gitmikex/infra-repo/master/virtualDataCenter/envDefaultBuildvalues.json) - Contains the default information for that particular datacenter, e.g. DNS,NTP, AS3 and DO RPM values, SNMP etc.
+*  [envDefaultBuildvalues](https://www.github.com/gitmikex/infra-repo/master/virtualDataCenter/envDefaultBuildvalues.json) - Contains the default information for that particular datacenter, e.g. DNS,NTP, AS3 and DO RPM values, SNMP etc.
 
 ### Structure of the [app repository](https://github.com/gitmikex/app-repo)
 
